@@ -1,0 +1,6 @@
+node_modules/
+design/*.html
+.env
+.env.*
+*.pem
+*.key
